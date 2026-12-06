@@ -147,7 +147,7 @@ Console Firebase → **Firestore Database → Règles** → coller `firestore.ru
 
 ### 4. Activer GitHub Pages
 
-Repo → **Settings → Pages** → Source `Deploy from a branch`, branche `main`, dossier `/ (root)`.
+Repo → **Settings → Pages** → Source `Deploy from a branch`, branche `main` (la prod ; on travaille sur `dev` et on la fusionne dans `main` pour publier), dossier `/ (root)`.
 Site en ligne sur `https://jobakledev.github.io/GoodFolksIndustries/`.
 
 ### 5. Créer les équipes, puis les joueurs
